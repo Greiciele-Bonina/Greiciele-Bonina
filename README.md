@@ -1,4 +1,22 @@
 
+<div align="center">
+  <img
+    src="https://github.com/user-attachments/assets/dda66595-7b31-4464-a621-07d83081cdda"
+    alt="Banner de apresentação - Greiciele Bonina"
+    width="100%"
+  />
+</div>
+
+<br>
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,python,django,git,github&theme=light" alt="Tecnologias" />
+
+</div>
+
 <br>
 
 ## 💼 Projetos
@@ -79,5 +97,41 @@ Projeto acadêmico de **UX/UI Design** que propõe centralizar eventos, cursos, 
 </td>
 </tr>
 </table>
+
+</div>
+
+<br>
+
+## 📜 Certificados
+
+<div align="center">
+
+![Banco de Dados](https://img.shields.io/badge/🗄️_Banco_de_Dados-2b2b2b?style=for-the-badge&labelColor=2b2b2b&color=e0e0e0)
+![Python Básico](https://img.shields.io/badge/🐍_Python_Básico-2b2b2b?style=for-the-badge&labelColor=2b2b2b&color=e0e0e0)
+
+<br>
+
+![Python com Django](https://img.shields.io/badge/🌐_Python_com_Django-2b2b2b?style=for-the-badge&labelColor=2b2b2b&color=e0e0e0)
+![Montador e Reparador](https://img.shields.io/badge/🖥️_Montador_e_Reparador_de_Computadores-2b2b2b?style=for-the-badge&labelColor=2b2b2b&color=e0e0e0)
+
+</div>
+
+<br>
+
+## 📬 Contato
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/greiciele-bonina/">
+<img src="https://img.shields.io/badge/LinkedIn-333333?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Greiciele-Bonina">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:gregrebonina@hotmail.com">
+<img src="https://img.shields.io/badge/E--mail-666666?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
