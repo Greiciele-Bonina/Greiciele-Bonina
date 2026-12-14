@@ -1,5 +1,5 @@
-<img width="1983" height="793" alt="ChatGPT Image 7 de ago  de 2026, 17_01_22" src="https://github.com/user-attachments/assets/dda66595-7b31-4464-a621-07d83081cdda" />
 
+<img width="1983" height="793" alt="ChatGPT Image 7 de ago de 2026, 17_01_22" src="https://github.com/user-attachments/assets/dda66595-7b31-4464-a621-07d83081cdda" />
 
 <br>
 
@@ -49,6 +49,23 @@ O objetivo foi compreender a estrutura de aplicações web utilizando o framewor
 <a href="https://github.com/Greiciele-Bonina/Python-com-Django">
 <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ♿ CodeBridge
+
+Protótipo de plataforma desenvolvido durante o **HackTech 2026**, com foco em acessibilidade digital e empregabilidade em Tecnologia da Informação.
+
+<a href="https://github.com/Greiciele-Bonina/CodeBridge">
+<img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
