@@ -1,16 +1,4 @@
 
-<img width="1983" height="793" alt="ChatGPT Image 7 de ago de 2026, 17_01_22" src="https://github.com/user-attachments/assets/dda66595-7b31-4464-a621-07d83081cdda" />
-
-<br>
-
-## 🛠️ Tecnologias
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,python,django,git,github&theme=light" alt="Tecnologias" />
-
-</div>
-
 <br>
 
 ## 💼 Projetos
@@ -67,40 +55,29 @@ Protótipo de plataforma desenvolvido durante o **HackTech 2026**, com foco em a
 </td>
 <td width="50%" valign="top">
 
+### 📍 Afluê — Plataforma de Oportunidades
+
+Projeto acadêmico de **UX/UI Design** que propõe centralizar eventos, cursos, atividades culturais e atendimentos gratuitos ou de baixo custo no Distrito Federal.
+
+**Processo de desenvolvimento:**
+- Pesquisa e análise de usuários;
+- Análise de concorrentes;
+- Personas e mapa de empatia;
+- Jornada do usuário;
+- Prototipação da solução.
+
+<a href="https://github.com/Greiciele-Bonina/aflue">
+<img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+<a href="https://www.figma.com/design/h9pK74niuXILUlAMghSDG8/Aflue?node-id=1-54&t=RNPf8FtnFoDlTrt3-1">
+<img src="https://img.shields.io/badge/Ver%20Prot%C3%B3tipo%20no%20Figma-8B5CF6?style=for-the-badge&logo=figma&logoColor=white" />
+</a>
+
 </td>
 </tr>
 </table>
-
-</div>
-
-<br>
-
-## 📜 Certificados
-
-<div align="center">
-
-![Banco de Dados](https://img.shields.io/badge/🗄️_Banco_de_Dados-2b2b2b?style=for-the-badge&labelColor=2b2b2b&color=e0e0e0)
-![Python Básico](https://img.shields.io/badge/🐍_Python_Básico-2b2b2b?style=for-the-badge&labelColor=2b2b2b&color=e0e0e0)
-<br>
-![Python com Django](https://img.shields.io/badge/🌐_Python_com_Django-2b2b2b?style=for-the-badge&labelColor=2b2b2b&color=e0e0e0)
-![Montador e Reparador](https://img.shields.io/badge/🖥️_Montador_e_Reparador_de_Computadores-2b2b2b?style=for-the-badge&labelColor=2b2b2b&color=e0e0e0)
-
-</div>
-
-<br>
-
-## 📬 Contato
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/greiciele-bonina/">
-<img src="https://img.shields.io/badge/LinkedIn-333333?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/Greiciele-Bonina">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="mailto:gregrebonina@hotmail.com">
-<img src="https://img.shields.io/badge/E--mail-666666?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
 
 </div>
