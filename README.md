@@ -90,7 +90,7 @@ Projeto acadêmico de **UX/UI Design** que propõe centralizar eventos, cursos, 
 
 <br><br>
 
-<a href="https://www.figma.com/design/h9pK74niuXILUlAMghSDG8/Aflue?node-id=1-54&t=RNPf8FtnFoDlTrt3-1">
+<a href="https://www.figma.com/proto/h9pK74niuXILUlAMghSDG8/Aflue?node-id=1-932&t=GF7MnioDqcj69kb3-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1877">
 <img src="https://img.shields.io/badge/Ver%20Prot%C3%B3tipo%20no%20Figma-8B5CF6?style=for-the-badge&logo=figma&logoColor=white" />
 </a>
 
