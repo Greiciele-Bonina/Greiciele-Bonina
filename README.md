@@ -106,7 +106,7 @@ Projeto acadêmico de **UX/UI Design** que propõe centralizar eventos, cursos, 
 <tr>
 <td width="50%" valign="top">
 
-### 💪 FitLife — Sistema de Apoio à Rotina de Academia
+### <img src="assets/fitlife-logo.png" alt="Logo FitLife" width="55" align="center" /> FitLife
 
 Projeto acadêmico desenvolvido em equipe de quatro integrantes, utilizando a linguagem **C**, com funcionalidades voltadas à rotina de academia.
 
@@ -126,7 +126,7 @@ A interface demonstrativa foi criada posteriormente com auxílio de IA, utilizan
 <br><br>
 
 <a href="https://greiciele-bonina.github.io/FitLife/">
-<img src="https://img.shields.io/badge/Ver%20Projeto-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Acessar-24745C?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 </td>
