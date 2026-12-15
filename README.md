@@ -70,6 +70,12 @@ Protótipo de plataforma desenvolvido durante o **HackTech 2026**, com foco em a
 <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<br><br>
+
+<a href="https://greiciele-bonina.github.io/CodeBridge/">
+<img src="https://img.shields.io/badge/Ver%20Prot%C3%B3tipo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
 </td>
 <td width="50%" valign="top">
 
